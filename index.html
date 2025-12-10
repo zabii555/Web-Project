@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <nav>
+      <a href="">Home</a>
+      <a href="">About</a>
+      <a href="">Services</a>
+      <a href="">Projects</a>
+      <a href="">Portfolio</a>
+      <span></span>
+    </nav>
+
+    <!-- zabii code -->
+    <!DOCTYPE html>
+    <html lang="en">
+      <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Document</title>
+        <link rel="stylesheet" href="style.c" />
+      </head>
+      <body>
+        <!-- Lable input -->
+
+        <!-- Zabi code -->
+        <div class="form">
+          <input type="text" placeholder="" class="textbox" />
+          <label class="form-lable"> Email </label>
+        </div>
+        <!-- style -->
+        <style>
+          *,
+          body {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+          }
+
+          body {
+            background-color: black;
+            place-items: center;
+            position: relative;
+            display: grid;
+            justify-content: center;
+            width: 100%;
+            color: aliceblue;
+            height: 100vh;
+          }
+          .form {
+            position: relative;
+            /* box-shadow: 3px 4px 4px 5px green; */
+          }
+          .textbox {
+            border: 2px solid white;
+            box-shadow: 0 0 4px 3px #adffff;
+            padding: 7px;
+            border-radius: 7px;
+            background-color: transparent;
+            color: rgb(247, 2, 2);
+            outline: none;
+            font-size: 20px;
+          }
+
+          .form-lable {
+            position: absolute;
+            left: 20px;
+            top: 10px;
+            cursor: text;
+            color: aliceblue;
+            transition: top 200ms ease-in, left 200ms ease-in;
+              font-size:100ms ease-in ;
+          }
+
+          .textbox:focus {
+            border: 2px solid #adffff;
+          }
+
+          .textbox:focus ~ .form-lable,
+          .textbox:not(:placeholder-shown).textbox:not(:focus) ~ .form-lable {
+            top: -0.6rem;
+            left: 0.6rem;
+            font-size: 15px;
+            text-decoration: none;
+            color: #ffffffb6;
+          }
+        </style>
+      </body>
+    </html>
+    <!-- zabii sec-Code -->
+    <!DOCTYPE html>
+    <html lang="en">
+      <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Document</title>
+        <link rel="stylesheet" href="style.css" />
+      </head>
+      <body>
+        <div class="buttons">
+          <button>Home</button>
+          <button>About</button>
+          <button>Services</button>
+          <button>Contacts</button>
+          <button>Zabii</button>
+        </div>
+
+        <!-- Style -->
+        <style>
+          *,
+          body {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+          }
+
+          body {
+            background-color: black;
+            position: relative;
+            place-items: center;
+            display: grid;
+            justify-content: center;
+            overflow: hidden;
+          }
+
+          .buttons {
+            display: flex;
+            gap: 50px;
+          }
+
+          button {
+            display: flex;
+            background-color: transparent;
+            border: none;
+            font-size: 20px;
+            color: aliceblue;
+            font-weight: bold;
+            cursor: pointer;
+            border: 2px solid rgb(0, 249, 249);
+            border-radius: 15px;
+            padding: 5px 15px;
+          }
+          button:hover {
+            color: rgb(0, 249, 249);
+            box-shadow: 0 0 4px 6px rgb(0, 249, 249);
+            /* background-color:  rgb(0, 249, 249); */
+            border: 2px soli rgb(0, 249, 249);
+            /* padding: 5px 15px; */
+            border-radius: 10px;
+            transition: 0.5s;
+          }
+        </style>
+      </body>
+    </html>
+  </body>
+</html>

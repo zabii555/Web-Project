@@ -1,0 +1,74 @@
+*,
+body {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: black;
+  /* justify-content: center; */
+  /* align-items: center; */
+  /* color: aliceblue; */
+  min-height: 100vh;
+  place-items: center;
+  /* display: grid; */
+}
+
+nav {
+  align-items: center;
+  height: 50px;
+  display: flex;
+  justify-content: center;
+  position: relative;
+  /* gap: 70px; */
+  /* position: relative; */
+  background-color: #222;
+  width: 524px;
+  border-radius: 10px;
+  height: 50px;
+}
+
+nav a {
+  color: aliceblue;
+  text-decoration: none;
+  /* display: inline-block; */
+  font-size: 20px;
+  position: relative;
+  padding: 0 20px;
+  z-index: 1;
+}
+
+nav span {
+  position: absolute;
+  top: 0;
+  /* right: 0px; */
+  left: 2px;
+  width: 100px;
+  height: 100%;
+  background: linear-gradient(46deg, rgb(254, 53, 53));
+  border-radius: 8px;
+  transition: 0.5s;
+}
+nav a:nth-child(1):hover ~ span {
+  left: 0px;
+  right: 100px;
+  width: 100px;
+}
+
+nav a:nth-child(2):hover ~ span {
+  left: 100px;
+  width: 100px;
+}
+nav a:nth-child(3):hover ~ span {
+  left: 200px;
+  width: 100pxpx;
+}
+nav a:nth-child(4):hover ~ span {
+  left: 300px;
+  /* width: 85px; */
+}
+nav a:nth-child(5):hover ~ span {
+  left: 410px;
+  /* width: 85px; */
+}
